@@ -1,0 +1,28 @@
+.home-container {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.right-panel {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 4px;
+  background: white;
+}
+
+.selector-block {
+  border: 1px solid #64b5f6;
+  padding: 15px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  background: white;
+}
+
+.fires-block {
+  border: 1px solid #4db6ac;
+  padding: 15px;
+  border-radius: 4px;
+  background: white;
+}

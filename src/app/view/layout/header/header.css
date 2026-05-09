@@ -1,0 +1,38 @@
+header {
+  color: #333;
+  padding: 15px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  background: #f5f5f5;
+  border: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 {
+  color: #333;
+  margin: 0;
+  font-weight: normal;
+  flex: 1;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+a {
+  color: #555;
+  text-decoration: none;
+  font-weight: normal;
+  padding: 6px 12px;
+  border-radius: 3px;
+}
+
+a:hover {
+  background: #e0e0e0;
+  color: #333;
+}
+

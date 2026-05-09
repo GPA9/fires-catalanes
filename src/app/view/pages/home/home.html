@@ -1,0 +1,41 @@
+<div class="home-container">
+
+  <!-- PANEL IZQUIERDO -->
+  <div class="left-panel">
+
+    <!-- Bloque 1: Selector -->
+    <div class="selector-block">
+      <h2>Selecciona una comarca</h2>
+
+      <comarca-list 
+        [fairs]="fairs"
+        (comarcaSelected)="selected = $event">
+      </comarca-list>
+
+      <p><strong>Has seleccionat:</strong> {{ selected || '---' }}</p>
+    </div>
+
+    <!-- Bloque 2: Llistat de fires (SEPARADO) -->
+    <div class="fires-block">
+      <h2>Llistat de fires</h2>
+
+      @if(selected) {
+        <fair-list [fairs]="fairs.filter(f => f.regionName === selected)"></fair-list>
+      } @else {
+        <p>Selecciona una comarca per veure les fires.</p>
+      }
+    </div>
+
+  </div>
+
+  <div class="right-panel">
+    <h2>Fires preferides</h2>
+
+    @if(favorites.length > 0) {
+      <fair-list [fairs]="favorites"></fair-list>
+    } @else {
+      <p>No tens cap fira preferida.</p>
+    }
+  </div>
+
+</div>
